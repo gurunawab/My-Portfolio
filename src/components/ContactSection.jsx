@@ -1,10 +1,10 @@
 import { 
+    Github,
     Instagram, 
     Linkedin, Mail,
      MapPin, 
      Phone, 
      Send, 
-     Twitch, 
      Twitter 
     } from "lucide-react";
 import {cn} from "@/lib/utils";
@@ -90,17 +90,17 @@ export const ContactSection = () => {
                    <div className="pt-8">
                      <h4 className="font-medium"> Connect With Me</h4>
                      <div className="flex space-x-4 justify-center">
-                        <a href="#" target="_blank">
+                        <a href="www.linkedin.com/in/uday-sen-04b015351" target="_blank">
                             <Linkedin />
                         </a>
-                        <a href="#" target="_blank">
+                        <a href="x.com/GNGuruNawab1" target="_blank">
                             <Twitter />
                         </a>
-                        <a href="#" target="_blank">
+                        <a href="https://www.instagram.com/___udaysen_07___?igsh=MTNraDQwM2V1bmIxYg==" target="_blank">
                             <Instagram />
                         </a>
-                        <a href="#" target="_blank">
-                            <Twitch />
+                        <a href="https://github.com/gurunawab" target="_blank">
+                            <Github />
                         </a>
                      </div>
                    </div>
